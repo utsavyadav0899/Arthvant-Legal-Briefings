@@ -1,3 +1,42 @@
 {
-  "briefings": []
+  "briefings": [
+    {
+      "date": "2026-12-23",
+      "title": "Daily Legal Briefing",
+      "jurisdiction": "India · United Arab Emirates",
+      "summary": "SEBI-approved changes to SME listings, fundraising monitoring and FPI disclosures; proposed GST changes affecting cross-border services; new UAE input VAT recovery limits from 1 January 2027; and a SEBI caution on unregulated fractional property platforms.",
+      "sections": [
+        {
+          "heading": "India",
+          "paragraphs": [
+            "SEBI approves a revised SME listing framework. The Securities and Exchange Board of India (SEBI) Board approved changes to the small and medium enterprise (SME) initial public offering (IPO) framework. Eligibility will move to post-issue market-capitalisation bands: up to ₹1,000 crore must list on the SME platform; above ₹1,000 crore up to ₹4,000 crore may choose either platform, subject to conditions; above ₹4,000 crore must list on the Main Board. The minimum application value falls from ₹2 lakh to ₹1 lakh, while the minimum number of allottees rises from 200 to 500. An average operating profit test of ₹3 crore over three preceding years is introduced, with an alternative route requiring at least 75% of the net offer to qualified institutional buyers. The changes are Board-approved but await Gazette notification. A 90-day transition will run from notification; fresh filings must then use the revised framework. Separate circulars will set the start dates for one-share trading lots and removal of compulsory market-making. Issuers considering a filing should continue to check the existing rules until the amendments are notified. [1]",
+            "SEBI approves direct monitoring of use of fundraising proceeds. SEBI also approved amendments requiring a monitoring agency for all covered fund-raising issues, regardless of issue size, except offers for sale by selling shareholders. The agency will send its report directly to the stock exchange within 45 days after each quarter (half-yearly for SME-listed entities), and within 60 days after the final quarter. If an issuer does not cooperate, the agency must report using the best information available and identify the non-cooperation; the exchange will levy ₹50,000 for each reported instance in a quarter. The amendments are not yet operative: Gazette amendments are still required. Companies planning public offers, preferential issues or qualified institutional placements should budget for monitoring and build timely information-sharing duties into internal controls and agency engagement letters. [1]",
+            "SEBI approves removal of additional disclosure framework for certain foreign portfolio investors. The Board approved removal of the 2023 additional disclosure framework (ADF), which required certain foreign portfolio investors (FPIs), including specified high-concentration and high-value holders, to disclose ownership and control through to natural persons without a threshold. The change will also cover segregated FPI portfolios and offshore derivative instrument subscribers. It will take effect only when SEBI notifies amendments to the FPI Regulations and repeals the relevant Master Circular provisions. Until then, existing ADF requirements should not be treated as withdrawn. The Board also approved replacement of the separate two-thirds/75% investor-consent tests for alternative investment funds (AIFs) with a uniform 75% by value, plus broader related-party conflict rules; those amendments likewise require notification. [1]",
+            "GST amendment Bills introduced: cross-border service rules proposed. The Central Goods and Services Tax (Amendment) Bill, 2026 and Integrated Goods and Services Tax (Amendment) Bill, 2026 were introduced in the Lok Sabha on 21 December and remain pending. The IGST Bill proposes changes to the export-of-services definition and place-of-supply treatment for certain performance-based services on goods made available to an Indian supplier by an overseas recipient. It also proposes zero-rating for specified goods delivered to a Special Economic Zone or Free Trade Warehousing Zone for an overseas buyer, subject to receipt of permitted foreign exchange or rupee payment. These are proposals, not current law. Indian exporters serving overseas clients should not change invoice or tax positions until Parliament enacts the Bills and the provisions commence. [2]"
+          ]
+        },
+        {
+          "heading": "United Arab Emirates",
+          "paragraphs": [
+            "Input VAT recovery: new cash-payment thresholds from 1 January 2027. Ministerial Decision No. 256 of 2026 sets two limits for input value added tax (VAT) recovery where consideration is paid, or intended to be paid, in cash: AED 100,000 for each supply and AED 1 million across all cash-paid supplies in any 12 consecutive months. Both tests apply. “Cash” includes any method that does not allow the transfer through a licensed financial institution to be verified. Splitting a supply, consideration, invoices or payments to avoid the limits is prohibited. The decision does not ban cash payments; it restricts input VAT recovery. It applies to supplies whose date of supply is on or after 1 January 2027. VAT-registered businesses should review payment methods, supplier controls and evidence retention before that date. [3]"
+          ]
+        },
+        {
+          "heading": "India — real estate investment",
+          "paragraphs": [
+            "SEBI cautions against unregulated fractional property platforms. SEBI warned that some platforms offer fractional real-estate exposure through shares, units or digital tokens while promising income or capital growth, but are not regulated under the SEBI Real Estate Investment Trusts Regulations, 2014. Investors using them do not have access to SEBI grievance mechanisms. SEBI distinguished these offers from registered REITs and small and medium REITs (SM-REITs), which are regulated. This is a regulatory caution, not a new licensing rule. Before investing in or documenting a fractional-property structure, parties should verify whether the platform and product fall within a registered SEBI framework and avoid describing an unregistered offer as a SEBI-regulated REIT. [4]"
+          ]
+        },
+        {
+          "heading": "Sources",
+          "bullets": [
+            "[1] Securities and Exchange Board of India, Press Release PR No. 85/2026, “Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026”, 22 December 2026, sections A–D.",
+            "[2] Central Goods and Services Tax (Amendment) Bill, 2026, Bill No. 163 of 2026, introduced 21 December 2026; Integrated Goods and Services Tax (Amendment) Bill, 2026, Bill No. 164 of 2026, introduced 21 December 2026. Digital Sansad records both Bills as pending.",
+            "[3] UAE Ministry of Finance, Ministerial Decision No. 256 of 2026, Articles 3–5, issued 25 November 2026; Federal Tax Authority legislation register, updated 22 December 2026.",
+            "[4] Securities and Exchange Board of India, Press Release PR No. 84/2026, “Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate”, 21 December 2026."
+          ]
+        }
+      ]
+    }
+  ]
 }
